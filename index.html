@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="cabecalho">
+  <a href="#sobremim" class="botaoH">SOBRE MIM</a>
+    <a href="#habilidades" class="botaoH">HABILIDADES</a>
+    <a href="#contato" class="botaoH">CONTATO</a>
+    <a href="#projetos" class="botaoH">PROJETOS</a>
+    <label class="switch">
+      <input type="checkbox" id="check">
+      <span class="slider round"></span>
+    </label>
+  </header>
+  <main id="introducao">
+    <section class="container">
+      <div class="texto">
+        <p>OI, eu sou o</p>
+        <h2><a href="#">RAFAEL BATISTA<br>SILVA ABREU</a></h2>
+        <p>Programador <a href="#">Back<br>end</a></p>
+        <p>Definindo o <a href="#">futuro</a> do amanhã</p>
+        <button href="#contato" class="botaoContato">CONTATO</button>
+      </div>
+
+      <div class="foto">
+        <div class="foto-caixa">
+          <img src="1000095955.jpg" alt="" width="300px" height="330px">
+        </div>
+      </div>
+    </section>
+
+
+<section id="sobremim">
+  <h2 class="tituloSecao">SOBRE MIM</h2>
+  <div class="bloco bloco-sobremim">
+    <p>Sou Rafael, estudante do Cotemig, cursando segundo ano do ensino médio. Tenho interesse em desenvolvimento de software, sempre buscando aprender e evoluir. Pratico karate e tenho bastante disciplina, dedicação, obstinação e gosto de resolver problemas de forma criativa e eficiente.</p>
+  </div>
+
+  <h2 id="habilidades" class="tituloSecao">HABILIDADES</h2>
+  <div class="bloco bloco-habilidades">
+    <div class="icones">
+      <div class="icone" onclick="abrirModal('modal-csharp')">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" id="csharp" />
+      </div>
+      <div class="icone" onclick="abrirModal('modal-mysql')">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" id="mysql" />
+      </div>
+      <div class="icone" onclick="abrirModal('modal-html')">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" id="html" />
+      </div>
+      <div class="icone" onclick="abrirModal('modal-css')">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" id="css" />
+      </div>
+      <div class="icone" onclick="abrirModal('modal-js')">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" id="js" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog id="modal-csharp" class="modal">
+  <div class="modal-content">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="60" />
+    <p>C# é uma linguagem de programação moderna e orientada a objetos usada para desenvolvimento de aplicações robustas.</p>
+    <button onclick="fecharModal('modal-csharp')">Fechar</button>
+  </div>
+</dialog>
+
+<dialog id="modal-mysql" class="modal">
+  <div class="modal-content">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="60" />
+    <p>MySQL é um sistema de gerenciamento de banco de dados relacional amplamente utilizado.</p>
+    <button onclick="fecharModal('modal-mysql')">Fechar</button>
+  </div>
+</dialog>
+
+<dialog id="modal-html" class="modal">
+  <div class="modal-content">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="60" />
+    <p>HTML é a linguagem de marcação padrão para criar páginas da web.</p>
+    <button onclick="fecharModal('modal-html')">Fechar</button>
+  </div>
+</dialog>
+
+<dialog id="modal-css" class="modal">
+  <div class="modal-content">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="60" />
+    <p>CSS é usado para estilizar e organizar o layout de páginas da web.</p>
+    <button onclick="fecharModal('modal-css')">Fechar</button>
+  </div>
+</dialog>
+
+<dialog id="modal-js" class="modal">
+  <div class="modal-content">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="60" />
+    <p>JavaScript é uma linguagem de programação usada para criar interatividade em páginas da web.</p>
+    <button onclick="fecharModal('modal-js')">Fechar</button>
+  </div>
+</dialog>
+
+  <section id="projetos">
+    <h2 class="tituloSecao">PROJETOS</h2>
+    <div class="projetos-grid">
+      <div class="bloco bloco-projeto">
+        <h3 class="projeto-titulo">Reprodução site belara</h3>
+        <p class="projeto-desc">neste projeto fiz a reprodução de um site usando position</p>
+        <a class="github-link" href="https://github.com/RaFAELABREU249/Belara" target="_blank" rel="noopener">Link para o projeto</a>
+      </div>
+      <div class="bloco bloco-projeto">
+        <h3 class="projeto-titulo">Site e-comerce</h3>
+        <p class="projeto-desc">Neste projeto fiz um site estilo e-comerce</p>
+        <a class="github-link" href="https://github.com/RaFAELABREU249/Site-e-comerce" target="_blank" rel="noopener">Link para o projeto</a>
+      </div>
+      <div class="bloco bloco-projeto">
+        <h3 class="projeto-titulo">Site replica Tulen</h3>
+        <p class="projeto-desc">Neste projeto fiz varias funçoes com hover e grid</p>
+        <a class="github-link" href="https://github.com/RaFAELABREU249/site-display-grid" target="_blank" rel="noopener">Link para o projeto</a>
+      </div>
+      <div class="bloco bloco-projeto">
+        <h3 class="projeto-titulo">Meu github</h3>
+        <p class="projeto-desc">Link para minha pagina do github</p>
+        <a class="github-link" href="https://github.com/RaFAELABREU249" target="_blank" rel="noopener">Link para o github</a>
+      </div>
+    </div>
+  </section>
+
+<section id="contato">
+  <h2 class="tituloSecao">CONTATO</h2>
+  <div class="bloco-contato">
+    <form class="form-contato">
+      <div class="linha">
+        <input type="text" placeholder="Nome" required>
+        <input type="tel" placeholder="(31)99999-9999" id="telefone"  oninput=mascara_telefone() maxlength="14">
+      </div>
+      <div class="linha">
+        <input type="email" placeholder="E-mail" required>
+      </div>
+      <textarea placeholder="Mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</section>
+  
+  <footer id="rodape">
+    <div class="rodape-inner">
+      <p>© 2025 Rafael Batista Silva Abreu. Todos os direitos reservados.</p>
+      <p>Telefone: 98467-3679</p>
+      <p>Email: rafaelbatistasilvaabreu@gmail.com</p>
+    </div>
+  </footer>
+
+  </main>
+
+  <script src="script.js" defer></script>
+</section>
+</body>
+</html>
